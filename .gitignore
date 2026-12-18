@@ -1,0 +1,9 @@
+# Word originals, kept locally; the Markdown versions are in the repo
+*.docx
+~$*
+
+# GeoJSON exports duplicate the GeoPackages, and RugbyStreets.geojson is over GitHub's 100 MB limit
+RugbyMap/*.geojson
+RugbyMap/*.qmd
+
+__pycache__/
