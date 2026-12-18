@@ -11,3 +11,7 @@ Projection parameters, documentation and QGIS processing script may be found her
 - [The Rugby Projection](RugbyProjection.md): definition, parameters, distortion, inverse, prior art and citation
 - [rugby_projection.py](rugby_projection.py): QGIS Processing script
 - [RugbyMap/](RugbyMap/): the warped layers behind the map above (GeoPackage, in smell-map plane coordinates) and the basemap image
+
+## Acknowledgements
+
+Most of the code written with assistance from [Claude](https://claude.ai) (Anthropic).
