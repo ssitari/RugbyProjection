@@ -4,13 +4,21 @@ The **Rugby projection** (an instantiation of the *azimuthal hyperbolic–logari
 
 While similar distance distorting approaches have been made, no published projection with this radial function is known to exist. Thus, the naming rights belong to Rugby.
 
+---
+
+## Read it online
+
+[View on GitHub Pages](https://ssitari.github.io/RugbyProjection/)
+
+---
+
 ![The world on the Rugby projection, centered on Rugby's home in the Bronx: nearby streets and parks fill the middle of the disk, the rest of New York City curves around them, and the other continents are squeezed into thin arcs at the rim](images/rugby-map.png)
 
 Projection parameters, documentation and QGIS processing script may be found here:
 
 - [The Rugby Projection](RugbyProjection.md): definition, parameters, distortion, inverse, prior art and citation
 - [rugby_projection.py](rugby_projection.py): QGIS Processing script
-- [RugbyMap/](RugbyMap/): the warped layers behind the map above (GeoPackage, in smell-map plane coordinates) and the basemap image
+- [RugbyMap/](https://github.com/ssitari/RugbyProjection/tree/main/RugbyMap): the warped layers behind the map above (GeoPackage, in smell-map plane coordinates) and the basemap image
 
 ## Acknowledgements
 

@@ -1,0 +1,17 @@
+title: The Rugby Projection
+description: An azimuthal hyperbolic–logarithmic map projection, made for Rugby the dog
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+relative_links:
+  enabled: true
+exclude:
+  - RugbyMap
+  - "*.docx"
