@@ -23,4 +23,11 @@ Projection parameters, documentation and QGIS processing script may be found her
 
 ## Acknowledgements
 
+Map data for the layers in `RugbyMap/` and the map above:
+
+- Streets: [NYC Street Centerline (CSCL)](https://data.cityofnewyork.us/City-Government/Centerline/inkn-q76z), NYC Office of Technology and Innovation, via NYC Open Data
+- Parks: [NYC Planimetric Database: Open Space (Parks)](https://data.cityofnewyork.us/City-Government/NYC-Planimetric-Database-Open-Space-Parks-/g84h-jbjm), NYC Office of Technology and Innovation, via NYC Open Data
+- Boroughs: [Borough Boundaries](https://data.cityofnewyork.us/City-Government/Borough-Boundaries/gthc-hcne) (water areas excluded), NYC Department of City Planning, via NYC Open Data
+- Countries: [Admin 0 – Countries](https://www.naturalearthdata.com/downloads/), Natural Earth
+
 Most of the code written with assistance from [Claude](https://claude.ai) (Anthropic).
