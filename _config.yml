@@ -13,5 +13,6 @@ plugins:
 relative_links:
   enabled: true
 exclude:
-  - RugbyMap
+  - RugbyMap/
+  - README.md
   - "*.docx"

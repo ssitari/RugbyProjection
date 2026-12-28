@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Rugby Projection</title>
+  <meta name="description" content="An azimuthal hyperbolic–logarithmic map projection: the world according to Rugby the dog, centered on his bed in the Bronx.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IM+Fell+English&display=swap">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="kicker">An azimuthal hyperbolic–logarithmic projection</p>
+    <h1>The Rugby Projection</h1>
+    <p class="tagline">The world according to Rugby, centered on his bed</p>
+  </header>
+
+  <main>
+    <p>The <strong>Rugby projection</strong> (an instantiation of the <em>azimuthal hyperbolic–logarithmic projection</em>) is a whole-world map centered on the home of Rugby the dog (in this configuration, centered on Rugby’s bed, near -73.90,40.88). The projection is an attempt to visually represent the world according to Rugby and his own perception of smell space. For a human it will appear to squeeze distance so his neighborhood fills most of the map and further distances are pressed against the rim. As presented, everything within a mile of Rugby’s bed takes up 30% of the map's radius, and everything beyond 1,000 miles shares the outer 11%. It is named for Rugby, the world’s loveliest lagotto Romagnolo, currently living in the Bronx, for whom it was designed in December 2026. The Rugby projection is a “compromise” projection: it is neither conformal, equal-area nor equidistant. Like Rugby himself the projection seeks meaningful balance and compromise. Only directions from the heart are true.</p>
+
+    <p>While similar distance distorting approaches have been made, no published projection with this radial function is known to exist. Thus, the naming rights belong to Rugby.</p>
+
+    <figure>
+      <img src="images/rugby-map.png" width="1429" height="1010" alt="The world on the Rugby projection, centered on Rugby's home in the Bronx: nearby streets and parks fill the middle of the disk, the rest of New York City curves around them, and the other continents are squeezed into thin arcs at the rim">
+    </figure>
+
+    <h2>Explore</h2>
+    <p>Projection parameters, documentation and QGIS processing script may be found here:</p>
+    <ul class="explore">
+      <li><a href="RugbyProjection.html">The Rugby Projection</a><span>Definition, parameters, distortion, inverse, prior art and citation</span></li>
+      <li><a href="example-map.html">Rugby, the Center of the World</a><span>An example map on the Rugby projection, with a gazetteer of the known smells</span></li>
+      <li><a href="https://github.com/ssitari/RugbyProjection/blob/main/rugby_projection.py">rugby_projection.py</a><span>QGIS Processing script</span></li>
+      <li><a href="https://github.com/ssitari/RugbyProjection/tree/main/RugbyMap">RugbyMap/</a><span>The warped layers behind the map above (GeoPackage, in smell-map plane coordinates) and the basemap image</span></li>
+    </ul>
+
+    <h2>Acknowledgements</h2>
+    <p>Most of the code written with assistance from <a href="https://claude.ai">Claude</a> (Anthropic).</p>
+
+    <p class="motto" lang="la">Omnes viae ad lectum ducunt</p>
+  </main>
+
+  <footer>Source code, method notes and full citations: <a href="https://github.com/ssitari/RugbyProjection">ssitari/RugbyProjection</a>.</footer>
+</body>
+</html>

@@ -17,6 +17,7 @@ While similar distance distorting approaches have been made, no published projec
 Projection parameters, documentation and QGIS processing script may be found here:
 
 - [The Rugby Projection](RugbyProjection.md): definition, parameters, distortion, inverse, prior art and citation
+- [Rugby, the Center of the World](https://ssitari.github.io/RugbyProjection/example-map.html): an example map on the Rugby projection ([full-resolution SVG](RugbyMap.svg), 35 MB)
 - [rugby_projection.py](rugby_projection.py): QGIS Processing script
 - [RugbyMap/](https://github.com/ssitari/RugbyProjection/tree/main/RugbyMap): the warped layers behind the map above (GeoPackage, in smell-map plane coordinates) and the basemap image
 
